@@ -26,4 +26,4 @@ This is a frontend project that allows users to add, edit, delete, and search st
 
 ## 👨‍💻 Author
 
-Rohan Gupta
+<b>Rohan Gupta</b>
